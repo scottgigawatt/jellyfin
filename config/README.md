@@ -1,5 +1,8 @@
 # 🦀 Jellyfin Configuration: Your Treasure Map to Media Bliss! 🌊🍹
 
+> [!IMPORTANT]
+> **The standalone Jellyfin repository is deprecated.** Use the `jellyfin` preset in Plundarr and see the [Jellyfin client and customization guide](https://github.com/scottgigawatt/plundarr/blob/main/docs/project-guides/jellyfin.md).
+
 Ahoy, matey! 💀 This here **`config`** directory be the **captain’s quarters** for yer Jellyfin vessel. When ye hoist yer Jellyfin container with Docker Compose, this be where it stores **all its secrets, logs, and cached booty!** 🧼
 
 ## 🌍 The Captain’s Log: Directory Structure
